@@ -1,0 +1,175 @@
+---
+title: "Prism Launcher Release 12.0.0, available today"
+description: "That's right - three major releases in 2026!"
+date: 2026-12-01
+slug: "release-12.0.0"
+release_version: "12.0.0"
+minimum_macos_version: 13.0.0
+macos_file_extension: zip
+macos_signature: NeXFVuYCLmFLRDxXHAVZwErBC0xXq1Ufht7ltcJxjEtQSOw5AxrrTAmtPMaPxJGR4tmHEg6hzojRt1G0Qa5HBw==
+tags:
+  - Release
+---
+
+Hello there! This release - focusing on quality-of-life improvements - is our third major release of 2026, more than we've had in any other year!
+
+It might not be quite so ground-breaking as 10.0.0, but we do have some long-awaited features - such as support for an instance template folder and the ability to lock updates for individual mods!
+
+You can now get this version on [our downloads page](https://prismlauncher.org/download), or using the update button inside the launcher if available!
+
+---
+
+## Added
+
+- feat(launch): add pre-load command by [@Trial97](https://github.com/Trial97) in [#6041](https://github.com/PrismLauncher/PrismLauncher/pull/6041)
+- feat: add configurable world tools to instance toolbar by [@Trial97](https://github.com/Trial97) in [#6023](https://github.com/PrismLauncher/PrismLauncher/pull/6023)
+- Add Modrinth meta header `dependent_on` by [@Octol1ttle](https://github.com/Octol1ttle) in [#5831](https://github.com/PrismLauncher/PrismLauncher/pull/5831)
+- Add action to lock mod updates by [@Trial97](https://github.com/Trial97) in [#4470](https://github.com/PrismLauncher/PrismLauncher/pull/4470)
+- Add checkbox to disable profiler on next launch by [@TheKodeToad](https://github.com/TheKodeToad) in [#6024](https://github.com/PrismLauncher/PrismLauncher/pull/6024)
+- Add confirm dialog for updating modpack by [@TheKodeToad](https://github.com/TheKodeToad) in [#6079](https://github.com/PrismLauncher/PrismLauncher/pull/6079), [#6317](https://github.com/PrismLauncher/PrismLauncher/pull/6317) and [#6118](https://github.com/PrismLauncher/PrismLauncher/pull/6118)
+- Add conflict prompt to the Install Loader dialog by [@frapank](https://github.com/frapank) and [@Trial97](https://github.com/Trial97) in [#5758](https://github.com/PrismLauncher/PrismLauncher/pull/5758)
+- Add enabled mod count to mod window title. Fixes #5955 by [@NandoBF](https://github.com/NandoBF) in [#5984](https://github.com/PrismLauncher/PrismLauncher/pull/5984)
+- Add native library toggle for SDL by [@henriquekirchheck](https://github.com/henriquekirchheck) in [#5889](https://github.com/PrismLauncher/PrismLauncher/pull/5889)
+- Add option for template folder that gets copied to newly created instances by [@alcremieow](https://github.com/alcremieow) in [#6001](https://github.com/PrismLauncher/PrismLauncher/pull/6001)
+- Add option to disable the cat by [@relic4063](https://github.com/relic4063) in [#5883](https://github.com/PrismLauncher/PrismLauncher/pull/5883)
+- Add option whether to count instance in total playtime by [@arch1t3cht](https://github.com/arch1t3cht) in [#5765](https://github.com/PrismLauncher/PrismLauncher/pull/5765)
+- Add restart button to instance window by [@MSameer0](https://github.com/MSameer0) in [#5646](https://github.com/PrismLauncher/PrismLauncher/pull/5646)
+- Add setting to edit instance on double click by [@Octol1ttle](https://github.com/Octol1ttle) and [@MSameer0](https://github.com/MSameer0) in [#5630](https://github.com/PrismLauncher/PrismLauncher/pull/5630)
+- Add support for modrinth://modpack links by [@unnameduser5000](https://github.com/unnameduser5000) in [#5528](https://github.com/PrismLauncher/PrismLauncher/pull/5528)
+- Add support for multiple instance directories by [@Vishrut2403](https://github.com/Vishrut2403) in [#5827](https://github.com/PrismLauncher/PrismLauncher/pull/5827) and [#5894](https://github.com/PrismLauncher/PrismLauncher/pull/5894)
+- Add the option to sort instances by total playtime by [@Anceph](https://github.com/Anceph) in [#5714](https://github.com/PrismLauncher/PrismLauncher/pull/5714)
+- Allow editing auto generated instance name by [@Vishrut2403](https://github.com/Vishrut2403) in [#5837](https://github.com/PrismLauncher/PrismLauncher/pull/5837)
+- Allow selecting instance directory when creating a new instance by [@Vishrut2403](https://github.com/Vishrut2403) in [#5870](https://github.com/PrismLauncher/PrismLauncher/pull/5870)
+- Join servers/worlds on double click in instance lists by [@getchoo](https://github.com/getchoo) and [@Octol1ttle](https://github.com/Octol1ttle) in [#5941](https://github.com/PrismLauncher/PrismLauncher/pull/5941)
+- Make resources in the update resources dialogue easilly mass select o… by [@frigtear](https://github.com/frigtear) in [#5946](https://github.com/PrismLauncher/PrismLauncher/pull/5946)
+- Show version column for resource and shader packs by [@Vishrut2403](https://github.com/Vishrut2403) in [#6125](https://github.com/PrismLauncher/PrismLauncher/pull/6125)
+- UI tooltip to display mod dependencies. Fixes #5366 by [@NandoBF](https://github.com/NandoBF) in [#5986](https://github.com/PrismLauncher/PrismLauncher/pull/5986)
+- Update Modrinth api by [@Trial97](https://github.com/Trial97) in [#6045](https://github.com/PrismLauncher/PrismLauncher/pull/6045)
+- add category selector to icon picker dialog by [@TayouVR](https://github.com/TayouVR) in [#4397](https://github.com/PrismLauncher/PrismLauncher/pull/4397)
+- add file name column by [@Trial97](https://github.com/Trial97) in [#5505](https://github.com/PrismLauncher/PrismLauncher/pull/5505)
+- add setting to controll game assets download by [@Trial97](https://github.com/Trial97) in [#5355](https://github.com/PrismLauncher/PrismLauncher/pull/5355)
+- add setting to update minecraft instance setting to the latest available version by [@Trial97](https://github.com/Trial97) in [#3340](https://github.com/PrismLauncher/PrismLauncher/pull/3340)
+- feat(java): pin java installs per major version by [@Trial97](https://github.com/Trial97) in [#6169](https://github.com/PrismLauncher/PrismLauncher/pull/6169)
+- feat(mods): Allow filtering loader in Change Version dialog by [@Trial97](https://github.com/Trial97) in [#6108](https://github.com/PrismLauncher/PrismLauncher/pull/6108)
+- feat(mods): add release channel filtering for mod updates (#3404) by [@TheKodeToad](https://github.com/TheKodeToad) and [@XandarNull](https://github.com/XandarNull) in [#6016](https://github.com/PrismLauncher/PrismLauncher/pull/6016) and [#6143](https://github.com/PrismLauncher/PrismLauncher/pull/6143)
+- feat: Added Trashing for Flatpak by [@timoreo22](https://github.com/timoreo22) in [#5940](https://github.com/PrismLauncher/PrismLauncher/pull/5940)
+- feat: add Launch As account submenu to launch menu by [@Vishrut2403](https://github.com/Vishrut2403) in [#6142](https://github.com/PrismLauncher/PrismLauncher/pull/6142)
+- feat: add Manage Skins menu item to accounts button in MainWindow by [@qaptivator](https://github.com/qaptivator) in [#5414](https://github.com/PrismLauncher/PrismLauncher/pull/5414)
+- feat: add optional icons for groups by [@capeling](https://github.com/capeling) in [#6284](https://github.com/PrismLauncher/PrismLauncher/pull/6284)
+- feat: allow updating managed packs from a download URL by [@DasCanard](https://github.com/DasCanard) in [#6376](https://github.com/PrismLauncher/PrismLauncher/pull/6376)
+- fix(modplatform): update download when version changes by [@Trial97](https://github.com/Trial97) in [#6048](https://github.com/PrismLauncher/PrismLauncher/pull/6048)
+
+## Changed
+
+- Add `Launcher_WARNING_AS_ERROR` build option by [@getchoo](https://github.com/getchoo) in [#6325](https://github.com/PrismLauncher/PrismLauncher/pull/6325)
+- Auto-confirm Blocked Mods dialog when all mods have been matched by [@Octol1ttle](https://github.com/Octol1ttle) in [#6153](https://github.com/PrismLauncher/PrismLauncher/pull/6153)
+- Change setupwizard to synchronous by [@xydxydxyd1](https://github.com/xydxydxyd1) in [#6095](https://github.com/PrismLauncher/PrismLauncher/pull/6095)
+- Combine tests into single executable using standard CMake test driver by [@getchoo](https://github.com/getchoo) in [#6320](https://github.com/PrismLauncher/PrismLauncher/pull/6320)
+- Decrease default network timeout from 60 to 15 seconds by [@Octol1ttle](https://github.com/Octol1ttle) in [#6372](https://github.com/PrismLauncher/PrismLauncher/pull/6372)
+- Decrease low RAM warning threshold by [@Octol1ttle](https://github.com/Octol1ttle) in [#5995](https://github.com/PrismLauncher/PrismLauncher/pull/5995)
+- Don't run tests for MinGW-arm64 by [@getchoo](https://github.com/getchoo) in [#5878](https://github.com/PrismLauncher/PrismLauncher/pull/5878)
+- Icon theme tweaks by [@TheKodeToad](https://github.com/TheKodeToad) in [#6236](https://github.com/PrismLauncher/PrismLauncher/pull/6236)
+- Improve launcher folders UI by [@TheKodeToad](https://github.com/TheKodeToad) in [#6077](https://github.com/PrismLauncher/PrismLauncher/pull/6077) and [#6401](https://github.com/PrismLauncher/PrismLauncher/pull/6401)
+- Improved indicators for linked and update-locked items by [@TheKodeToad](https://github.com/TheKodeToad) in [#6296](https://github.com/PrismLauncher/PrismLauncher/pull/6296)
+- Improved instance toolbar by [@TheKodeToad](https://github.com/TheKodeToad) in [#6256](https://github.com/PrismLauncher/PrismLauncher/pull/6256) and [#6292](https://github.com/PrismLauncher/PrismLauncher/pull/6292)
+- List affected mods in "confirm disable" window. by [@Wouink](https://github.com/Wouink) and [@Octol1ttle](https://github.com/Octol1ttle) in [#5863](https://github.com/PrismLauncher/PrismLauncher/pull/5863)
+- Make "Retry Limit" setting limit the amount of _automatic_ retries by [@TheKodeToad](https://github.com/TheKodeToad) and [@Octol1ttle](https://github.com/Octol1ttle) in [#6371](https://github.com/PrismLauncher/PrismLauncher/pull/6371)
+- Make CMake presets more useful by [@getchoo](https://github.com/getchoo) and [@Octol1ttle](https://github.com/Octol1ttle) in [#6326](https://github.com/PrismLauncher/PrismLauncher/pull/6326)
+- Merge name and image resource columns by [@TheKodeToad](https://github.com/TheKodeToad) in [#6154](https://github.com/PrismLauncher/PrismLauncher/pull/6154)
+- Move world import, copy and delete actions to tasks by [@andrey545454](https://github.com/andrey545454) in [#5742](https://github.com/PrismLauncher/PrismLauncher/pull/5742)
+- Select newly added icon in icon picker by [@Vishrut2403](https://github.com/Vishrut2403) in [#6305](https://github.com/PrismLauncher/PrismLauncher/pull/6305)
+- Use Google Material/Breeze icons by default by [@TheKodeToad](https://github.com/TheKodeToad) in [#6318](https://github.com/PrismLauncher/PrismLauncher/pull/6318)
+- Use official Qt binaries for MinGW by [@getchoo](https://github.com/getchoo) and [@DioEgizio](https://github.com/DioEgizio) in [#5908](https://github.com/PrismLauncher/PrismLauncher/pull/5908)
+- Use vcpkg on all platforms by [@getchoo](https://github.com/getchoo) in [#5866](https://github.com/PrismLauncher/PrismLauncher/pull/5866)
+- add ?otc= to visible msa login link by [@bunchy7s](https://github.com/bunchy7s) in [#6283](https://github.com/PrismLauncher/PrismLauncher/pull/6283)
+- build(cmake): add path hints for qt by [@getchoo](https://github.com/getchoo) in [#5767](https://github.com/PrismLauncher/PrismLauncher/pull/5767)
+- change: new AI policy by [@Octol1ttle](https://github.com/Octol1ttle) in [#6152](https://github.com/PrismLauncher/PrismLauncher/pull/6152)
+- chore!: update to qt 6.11.2 by [@DioEgizio](https://github.com/DioEgizio) in [#6052](https://github.com/PrismLauncher/PrismLauncher/pull/6052)
+- feat(servers): allow selecting and removing multiple servers by [@Trial97](https://github.com/Trial97) in [#6229](https://github.com/PrismLauncher/PrismLauncher/pull/6229)
+- feat(worlds): allow selecting and deleting multiple worlds by [@Trial97](https://github.com/Trial97) in [#6228](https://github.com/PrismLauncher/PrismLauncher/pull/6228)
+- fix: decouple browser and device code auth error handling by [@YashRajCodes](https://github.com/YashRajCodes) in [#6129](https://github.com/PrismLauncher/PrismLauncher/pull/6129)
+- fix: do not fallback on native env vars with switcheroo is available by [@Jan200101](https://github.com/Jan200101) in [#5760](https://github.com/PrismLauncher/PrismLauncher/pull/5760)
+- fix: don't show folders in mod list by [@Vishrut2403](https://github.com/Vishrut2403) in [#6086](https://github.com/PrismLauncher/PrismLauncher/pull/6086)
+
+## Fixed
+
+- fix(modplatform): search on context-menu edits by [@Trial97](https://github.com/Trial97) in [#6107](https://github.com/PrismLauncher/PrismLauncher/pull/6107)
+- (Linux) Fix precidence for icon themes by [@TheKodeToad](https://github.com/TheKodeToad) in [#6230](https://github.com/PrismLauncher/PrismLauncher/pull/6230)
+- Add proper escaping for .desktop entries by [@dkarvik](https://github.com/dkarvik) and [@Octol1ttle](https://github.com/Octol1ttle) in [#5581](https://github.com/PrismLauncher/PrismLauncher/pull/5581)
+- Avoid theming other apps/UIs on MacOS Golden Gate by [@TheKodeToad](https://github.com/TheKodeToad) and [@getchoo](https://github.com/getchoo) in [#6443](https://github.com/PrismLauncher/PrismLauncher/pull/6443)
+- Consistently use KeepAspectRatio for resource icons by [@TheKodeToad](https://github.com/TheKodeToad) in [#6145](https://github.com/PrismLauncher/PrismLauncher/pull/6145)
+- Extract natives into symlinked instances by [@Vishrut2403](https://github.com/Vishrut2403) in [#6202](https://github.com/PrismLauncher/PrismLauncher/pull/6202)
+- Fix Forge WARN/ERROR lines not being colored in the Other Logs tab by [@desvaters](https://github.com/desvaters) in [#5835](https://github.com/PrismLauncher/PrismLauncher/pull/5835)
+- Fix Modrinth authors no longer showing up by [@TheKodeToad](https://github.com/TheKodeToad) in [#6576](https://github.com/PrismLauncher/PrismLauncher/pull/6576)
+- Fix a few issues with instance icon folder by [@TheKodeToad](https://github.com/TheKodeToad) in [#6075](https://github.com/PrismLauncher/PrismLauncher/pull/6075)
+- Fix account buttons disabled after adding a Microsoft account by [@Vishrut2403](https://github.com/Vishrut2403) in [#6204](https://github.com/PrismLauncher/PrismLauncher/pull/6204)
+- Fix building with ASAN on MSVC by [@getchoo](https://github.com/getchoo) in [#6336](https://github.com/PrismLauncher/PrismLauncher/pull/6336)
+- Fix crash when opening mods tab after launching an instance by [@Vishrut2403](https://github.com/Vishrut2403) in [#5707](https://github.com/PrismLauncher/PrismLauncher/pull/5707)
+- Fix crash when renaming or deleting instance with its window open by [@Trial97](https://github.com/Trial97) in [#6394](https://github.com/PrismLauncher/PrismLauncher/pull/6394)
+- Fix crashes when using the launcher too enthusiastically by [@TheKodeToad](https://github.com/TheKodeToad) in [#5876](https://github.com/PrismLauncher/PrismLauncher/pull/5876) and [#5903](https://github.com/PrismLauncher/PrismLauncher/pull/5903)
+- Fix game argument expansion by [@TheKodeToad](https://github.com/TheKodeToad) in [#6559](https://github.com/PrismLauncher/PrismLauncher/pull/6559)
+- Fix hard link count warning for disabled tracked mods by [@Vishrut2403](https://github.com/Vishrut2403) in [#6194](https://github.com/PrismLauncher/PrismLauncher/pull/6194)
+- Fix manual refresh being skipped on active account by [@catfromplan9](https://github.com/catfromplan9) in [#5920](https://github.com/PrismLauncher/PrismLauncher/pull/5920)
+- Fix overrides not being applied until the setting is changed by [@TheKodeToad](https://github.com/TheKodeToad) in [#6255](https://github.com/PrismLauncher/PrismLauncher/pull/6255)
+- Fix parsing component conflicts by [@TheKodeToad](https://github.com/TheKodeToad) in [#6464](https://github.com/PrismLauncher/PrismLauncher/pull/6464)
+- Fix path traversal in IconList by [@TheKodeToad](https://github.com/TheKodeToad) in [#6282](https://github.com/PrismLauncher/PrismLauncher/pull/6282)
+- Fix some atl install bugs by [@Trial97](https://github.com/Trial97) in [#6035](https://github.com/PrismLauncher/PrismLauncher/pull/6035)
+- Fix the migration dialog constantly appearing when setting data folder through CLI by [@TheKodeToad](https://github.com/TheKodeToad) in [#6465](https://github.com/PrismLauncher/PrismLauncher/pull/6465)
+- Fix/3782 stale suggested icon by [@nicyoong](https://github.com/nicyoong) in [#6084](https://github.com/PrismLauncher/PrismLauncher/pull/6084)
+- Fix/6047 malformed toml crash by [@nicyoong](https://github.com/nicyoong) in [#6061](https://github.com/PrismLauncher/PrismLauncher/pull/6061)
+- Follow platform conventions for data units by [@TheKodeToad](https://github.com/TheKodeToad) in [#6400](https://github.com/PrismLauncher/PrismLauncher/pull/6400)
+- Globally disable pop-ups for comboboxes by [@Octol1ttle](https://github.com/Octol1ttle) in [#5874](https://github.com/PrismLauncher/PrismLauncher/pull/5874)
+- Keep en_US completeness by [@Vishrut2403](https://github.com/Vishrut2403) in [#6187](https://github.com/PrismLauncher/PrismLauncher/pull/6187)
+- ListViewDelegate: set data _before_ emitting signals by [@Octol1ttle](https://github.com/Octol1ttle) in [#5853](https://github.com/PrismLauncher/PrismLauncher/pull/5853)
+- Load world metadata asynchronously to avoid blocking UI thread by [@Vishrut2403](https://github.com/Vishrut2403) in [#5845](https://github.com/PrismLauncher/PrismLauncher/pull/5845)
+- Prefer native rendering for QListView by [@TheKodeToad](https://github.com/TheKodeToad) in [#6102](https://github.com/PrismLauncher/PrismLauncher/pull/6102)
+- Remember last refresh to avoid unnecessary cache invalidation by [@Octol1ttle](https://github.com/Octol1ttle) in [#6438](https://github.com/PrismLauncher/PrismLauncher/pull/6438)
+- ResourceFolderModel: move resource resolving tasks to separate thread (properly) by [@Octol1ttle](https://github.com/Octol1ttle) in [#6042](https://github.com/PrismLauncher/PrismLauncher/pull/6042)
+- Set ModrinthInstanceCreationTask abortable to fix bug where you cant abort by [@frigtear](https://github.com/frigtear) in [#5933](https://github.com/PrismLauncher/PrismLauncher/pull/5933)
+- Show extraction progress when importing worlds by [@Vishrut2403](https://github.com/Vishrut2403) in [#6149](https://github.com/PrismLauncher/PrismLauncher/pull/6149)
+- Sort mod Minecraft versions as version lists by [@andrey545454](https://github.com/andrey545454) in [#5705](https://github.com/PrismLauncher/PrismLauncher/pull/5705)
+- Specify date format when parsing 'Expires' header by [@Octol1ttle](https://github.com/Octol1ttle) in [#6437](https://github.com/PrismLauncher/PrismLauncher/pull/6437)
+- Trim whitespace from environment variables by [@andrey545454](https://github.com/andrey545454) in [#5704](https://github.com/PrismLauncher/PrismLauncher/pull/5704)
+- UI alignment fixes by [@TheKodeToad](https://github.com/TheKodeToad) in [#6007](https://github.com/PrismLauncher/PrismLauncher/pull/6007)
+- Update tree scrollbar when toggling resource columns by [@Vishrut2403](https://github.com/Vishrut2403) in [#6365](https://github.com/PrismLauncher/PrismLauncher/pull/6365)
+- Use built-in Bright/Dark theme by default on macOS too by [@TheKodeToad](https://github.com/TheKodeToad) in [#6163](https://github.com/PrismLauncher/PrismLauncher/pull/6163)
+- [Nix] Use final launcher wrapper in instance shortcuts by [@getchoo](https://github.com/getchoo) in [#5751](https://github.com/PrismLauncher/PrismLauncher/pull/5751)
+- chore: update zh_Hant_HK slug name in language list by [@lifehome](https://github.com/lifehome) in [#5559](https://github.com/PrismLauncher/PrismLauncher/pull/5559)
+- feat: warn when changing mod version while running by [@Trial97](https://github.com/Trial97) in [#6106](https://github.com/PrismLauncher/PrismLauncher/pull/6106)
+- fix some path traversal by [@Trial97](https://github.com/Trial97) in [#6264](https://github.com/PrismLauncher/PrismLauncher/pull/6264)
+- fix(ModrinthModel): align modpack search pagination by [@INKCR0W](https://github.com/INKCR0W) in [#6538](https://github.com/PrismLauncher/PrismLauncher/pull/6538)
+- fix(UI): Set active window as parent for NetworkJobFailedDialog by [@sinidiem](https://github.com/sinidiem) in [#5598](https://github.com/PrismLauncher/PrismLauncher/pull/5598)
+- fix(archive): rebase hard link targets onto the extraction root by [@Trial97](https://github.com/Trial97) in [#6100](https://github.com/PrismLauncher/PrismLauncher/pull/6100)
+- fix(auth): add a 403 (ContentAccessDenied) fallback by [@bunchy7s](https://github.com/bunchy7s) in [#6137](https://github.com/PrismLauncher/PrismLauncher/pull/6137)
+- fix(fabric): correctly parse dictionary mod icons by [@AhmedAliElashmawy](https://github.com/AhmedAliElashmawy) in [#6000](https://github.com/PrismLauncher/PrismLauncher/pull/6000)
+- fix(javawizardwidget): prevent spacer double-free in destructor by [@Trial97](https://github.com/Trial97) in [#6192](https://github.com/PrismLauncher/PrismLauncher/pull/6192)
+- fix(logs): don't hold back text that only looks like a log4j event by [@c8dhjp4tyv-bit](https://github.com/c8dhjp4tyv-bit) in [#6080](https://github.com/PrismLauncher/PrismLauncher/pull/6080)
+- fix(logs): read log4j event timestamps as milliseconds by [@c8dhjp4tyv-bit](https://github.com/c8dhjp4tyv-bit) in [#6081](https://github.com/PrismLauncher/PrismLauncher/pull/6081)
+- fix(modrinth): give every search category a facet array of its own by [@Trial97](https://github.com/Trial97) in [#6099](https://github.com/PrismLauncher/PrismLauncher/pull/6099)
+- fix(resources): validate index in onResourceToggle by [@Trial97](https://github.com/Trial97) in [#6036](https://github.com/PrismLauncher/PrismLauncher/pull/6036)
+- fix(screenshots): join imgur deletehashes as repeated params by [@Trial97](https://github.com/Trial97) in [#6021](https://github.com/PrismLauncher/PrismLauncher/pull/6021)
+- fix(ui): use %n to make plural concious translations by [@nathan-vincent-dev](https://github.com/nathan-vincent-dev) in [#6384](https://github.com/PrismLauncher/PrismLauncher/pull/6384)
+- fix: atl pack install with no loader by [@Trial97](https://github.com/Trial97) in [#6489](https://github.com/PrismLauncher/PrismLauncher/pull/6489)
+- fix: correct line splitting for multibyte UTF-8 in gzipped logs by [@so5iso4ka](https://github.com/so5iso4ka) in [#6302](https://github.com/PrismLauncher/PrismLauncher/pull/6302)
+- fix: crash with visualvm, helped and tested by @Fabsgb by [@Trial97](https://github.com/Trial97) in [#6506](https://github.com/PrismLauncher/PrismLauncher/pull/6506)
+- fix: free QRcode after painting by [@Trial97](https://github.com/Trial97) in [#6274](https://github.com/PrismLauncher/PrismLauncher/pull/6274)
+- fix: free log model on reload by [@Trial97](https://github.com/Trial97) in [#6275](https://github.com/PrismLauncher/PrismLauncher/pull/6275)
+- fix: free old actions in showContext menu by [@Trial97](https://github.com/Trial97) in [#6277](https://github.com/PrismLauncher/PrismLauncher/pull/6277)
+- fix: guarantee lifetime of QByteArray returned by toLocal8Bit by [@pddshk](https://github.com/pddshk) in [#6258](https://github.com/PrismLauncher/PrismLauncher/pull/6258)
+- fix: only pass the demo applet parameter when launching the demo by [@Kim2091](https://github.com/Kim2091) in [#6051](https://github.com/PrismLauncher/PrismLauncher/pull/6051)
+- fix: preserve .minecraft data when updating CurseForge instances by [@nicyoong](https://github.com/nicyoong) in [#6066](https://github.com/PrismLauncher/PrismLauncher/pull/6066)
+- fix: preserve Windows paths in quoted Java arguments by [@nicyoong](https://github.com/nicyoong) in [#6069](https://github.com/PrismLauncher/PrismLauncher/pull/6069)
+- fix: report installed status for non-mod resources by [@Trial97](https://github.com/Trial97) in [#6059](https://github.com/PrismLauncher/PrismLauncher/pull/6059)
+- fix: some inconsitencies around the code by [@Trial97](https://github.com/Trial97) in [#6356](https://github.com/PrismLauncher/PrismLauncher/pull/6356)
+- refactor(launch): merge pre/post launch command steps by [@Trial97](https://github.com/Trial97) in [#6037](https://github.com/PrismLauncher/PrismLauncher/pull/6037)
+- support non mods deps by [@Trial97](https://github.com/Trial97) in [#5298](https://github.com/PrismLauncher/PrismLauncher/pull/5298)
+
+## Removed
+
+- Remove "Task aborted" message boxes by [@Octol1ttle](https://github.com/Octol1ttle) in [#5892](https://github.com/PrismLauncher/PrismLauncher/pull/5892)
+- Remove MCEdit world editor tool by [@Trial97](https://github.com/Trial97) in [#6022](https://github.com/PrismLauncher/PrismLauncher/pull/6022)
+- Remove MinGW-arm64 builds by [@getchoo](https://github.com/getchoo) in [#5899](https://github.com/PrismLauncher/PrismLauncher/pull/5899)
+- Remove ability to hide stuff on sidebar by [@TheKodeToad](https://github.com/TheKodeToad) and [@Octol1ttle](https://github.com/Octol1ttle) in [#6097](https://github.com/PrismLauncher/PrismLauncher/pull/6097)
+- Remove iOS and OSX icons by [@TheKodeToad](https://github.com/TheKodeToad) in [#6226](https://github.com/PrismLauncher/PrismLauncher/pull/6226)
+
+Full Changelog: <https://github.com/PrismLauncher/PrismLauncher/compare/11.0.0...12.0.0>
