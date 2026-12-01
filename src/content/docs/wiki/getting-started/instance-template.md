@@ -7,7 +7,7 @@ sidebar:
 
 ### What is an instance template?
 
-An instance template is a directory that may get copied into newly created instance directories if the user wishes so, this can be decided per instance.
+An instance template is a directory that may get copied into a newly created instance directory's `.minecraft` folder if the user wishes so, this can be decided per instance.
 This can be very useful if you want your `options.txt` file preserved without having to adjust your settings on every new instance, want to share saves, screenshots, or other directories between instances, or just want certain files to be present in new instances without having to manually copy them all the time.
 
 The instance template will respect symlinks if your operating system supports it, which means that e.g. screenshots can truly be shared between instances and don't have to be copied everytime.
@@ -25,7 +25,7 @@ either create the directory with the correct name (see [default data locations](
 ### Creating the template
 
 Creating the template is pretty straight-forward: Place every file or symlink you want the template to contain in the template directory.
-This preserves the file tree starting from the `minecraft` folder, which means users needing to place files at the exact subpath they should appear in the instance direcory.
+This preserves the file tree starting from the `minecraft` folder, which means users need to place files at the exact subpath they should appear in the minecraft direcory.
 
 For example, a newly created Minecraft 26.3 instance directory looks like this:
 
