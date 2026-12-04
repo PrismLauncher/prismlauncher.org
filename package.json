@@ -28,7 +28,7 @@
 	},
 	"devDependencies": {
 		"@astrojs/starlight": "0.37.7",
-		"@iconify-json/lucide": "1.2.162",
+		"@iconify-json/lucide": "1.2.163",
 		"@iconify-json/simple-icons": "1.2.105",
 		"@astrojs/cloudflare": "12.6.13",
 		"prettier": "3.10.1",
