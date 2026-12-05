@@ -59,9 +59,8 @@ const contributors = contributorsData.users as [string, string][];
 				Easily kill the Minecraft instance in the event of a crash or freeze.
 			</li>
 			<li>
-				Access your game logs or upload your logs to <a href="https://mclo.gs"
-					>mclo.gs</a
-				> easily.
+				Access your game logs or upload your logs to{" "}
+				<a href="https://mclo.gs">mclo.gs</a> easily.
 			</li>
 			<li>
 				Built with QT, making the launcher very performant and light on
@@ -76,43 +75,49 @@ const contributors = contributorsData.users as [string, string][];
 		<h2>Team</h2>
 		<h3>Maintainers</h3>
 		<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 not-prose">
-			{developers.map(([username]) => <PersonCard username={username} />)}
+			{developers.map(([username]) => (
+				<PersonCard username={username} />
+			))}
 		</div>
 		<h3>Moderators</h3>
 		<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 not-prose">
-			{moderators.map(([username]) => <PersonCard username={username} />)}
+			{moderators.map(([username]) => (
+				<PersonCard username={username} />
+			))}
 		</div>
 	</ProseCard>
 	<ProseCard>
 		<h2>Contributors</h2>
 		<div class="flex flex-wrap gap-2 not-prose">
-			{
-				contributors.map(([avatarUrl, profileUrl]) => {
-					const username = profileUrl.split("/").pop();
-					return (
-						<a
-							href={profileUrl}
-							target="_blank"
-							class="block hover:scale-110"
-							title={username}
-						>
-							<img
-								class="rounded-full w-12 h-12 border border-black/10 dark:border-white/10"
-								src={`${avatarUrl}&size=48`}
-								srcset={`${avatarUrl}&size=48 1x, ${avatarUrl}&size=96 2x`}
-								alt={`${username}'s GitHub avatar`}
-								loading="lazy"
-							/>
-						</a>
-					);
-				})
-			}
+			{contributors.map(([avatarUrl, profileUrl]) => {
+				const username = profileUrl.split("/").pop();
+				return (
+					<a
+						href={profileUrl}
+						target="_blank"
+						class="block hover:scale-110"
+						title={username}
+					>
+						<img
+							class="rounded-full w-12 h-12 border border-black/10 dark:border-white/10"
+							src={`${avatarUrl}&size=48`}
+							srcset={`${avatarUrl}&size=48 1x, ${avatarUrl}&size=96 2x`}
+							alt={`${username}'s GitHub avatar`}
+							loading="lazy"
+						/>
+					</a>
+				);
+			})}
 		</div>
 		<p>
-			Want to contribute? Check out our <a
+			Want to contribute? Check out our{" "}
+			<a
 				href="https://github.com/PrismLauncher/PrismLauncher"
-				class="underline">GitHub repository</a
-			> to get started!
+				class="underline"
+			>
+				GitHub repository
+			</a>{" "}
+			to get started!
 		</p>
 	</ProseCard>
 </MainLayout>

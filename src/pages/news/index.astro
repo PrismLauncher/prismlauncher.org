@@ -28,28 +28,24 @@ const [latestPost, ...remainingPosts] = posts;
 	</ProseCard>
 
 	<!-- featured latest post -->
-	{
-		latestPost && (
-			<Card>
-				<h2 class="heading-2 mb-4">Latest</h2>
-				<NewsCard post={latestPost} />
-			</Card>
-		)
-	}
+	{latestPost && (
+		<Card>
+			<h2 class="heading-2 mb-4">Latest</h2>
+			<NewsCard post={latestPost} />
+		</Card>
+	)}
 
 	<!-- all posts -->
-	{
-		remainingPosts.length > 0 && (
-			<Card>
-				<h2 class="heading-2 mb-4">All Posts</h2>
-				<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-					{remainingPosts.map((post) => (
-						<NewsCard post={post} />
-					))}
-				</div>
-			</Card>
-		)
-	}
+	{remainingPosts.length > 0 && (
+		<Card>
+			<h2 class="heading-2 mb-4">All Posts</h2>
+			<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+				{remainingPosts.map((post) => (
+					<NewsCard post={post} />
+				))}
+			</div>
+		</Card>
+	)}
 
 	<!-- rss feed link -->
 	<ProseCard class="text-center not-prose">

@@ -43,15 +43,13 @@ const filteredPosts = allPosts.filter(({ data }) => data.tags.includes(tag));
 		<TagFilter activeTag={tag} />
 	</ProseCard>
 
-	{
-		filteredPosts.length > 0 && (
-			<Card>
-				<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-					{filteredPosts.map((post) => (
-						<NewsCard post={post} />
-					))}
-				</div>
-			</Card>
-		)
-	}
+	{filteredPosts.length > 0 && (
+		<Card>
+			<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+				{filteredPosts.map((post) => (
+					<NewsCard post={post} />
+				))}
+			</div>
+		</Card>
+	)}
 </MainLayout>

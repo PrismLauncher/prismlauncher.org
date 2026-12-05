@@ -10,18 +10,16 @@ import { SOCIAL_LINKS } from "../data/social";
 
 	<!-- social links -->
 	<div class="flex justify-center items-center gap-4 mb-4">
-		{
-			SOCIAL_LINKS.map((social) => (
-				<a
-					href={social.href}
-					aria-label={social.label}
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					<Icon name={social.icon} size="24" />
-				</a>
-			))
-		}
+		{SOCIAL_LINKS.map((social) => (
+			<a
+				href={social.href}
+				aria-label={social.label}
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				<Icon name={social.icon} size="24" />
+			</a>
+		))}
 	</div>
 
 	<!-- footer text -->
