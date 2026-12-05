@@ -153,47 +153,44 @@ import themesDark from "../assets/screenshots/landing/themes_dark.png";
 		<h2>I want that!</h2>
 		<p>
 			You can install Prism Launcher on Windows, MacOS, and Linux. See the{" "}
-			<DownloadLink>Download page</DownloadLink> for more information. You can also
-			find community packages there.
+			<DownloadLink>Download page</DownloadLink> for more information. You can
+			also find community packages there.
 		</p>
 	</ProseCard>
 	<ProseCard>
 		<h2 id="get-involved">Get Involved</h2>
 		<div class="flex flex-wrap justify-center items-center gap-4 mb-4">
-			{
-				SOCIAL_LINKS.map((social) => (
-					<a
-						href={social.href}
-						aria-label={social.label}
-						class="text-prism-text-light dark:text-prism-text-dark"
-						target="_blank"
-						rel="noopener noreferrer"
+			{SOCIAL_LINKS.map((social) => (
+				<a
+					href={social.href}
+					aria-label={social.label}
+					class="text-prism-text-light dark:text-prism-text-dark"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					<Card
+						variant="foreground"
+						class="size-18 flex justify-center items-center"
 					>
-						<Card
-							variant="foreground"
-							class="size-18 flex justify-center items-center"
-						>
-							<Icon name={social.icon} size="36" />
-						</Card>
-					</a>
-				))
-			}
+						<Icon name={social.icon} size="36" />
+					</Card>
+				</a>
+			))}
 		</div>
 		<p>
 			Prism Launcher is an open-source project and we welcome contributions from
-			the community. You can find the source code on <a
-				href="https://github.com/PrismLauncher/PrismLauncher">GitHub</a
-			>. Join our <a href="https://discord.gg/ArX2nafFz2">Discord server</a> to chat
-			with other people. We also have a <a
-				href="https://matrix.to/#/#prismlauncher:matrix.org">Matrix space</a
-			> for those who don't use Discord.
+			the community. You can find the source code on{" "}
+			<a href="https://github.com/PrismLauncher/PrismLauncher">GitHub</a>. Join
+			our <a href="https://discord.gg/ArX2nafFz2">Discord server</a> to chat
+			with other people. We also have a{" "}
+			<a href="https://matrix.to/#/#prismlauncher:matrix.org">Matrix space</a>{" "}
+			for those who don't use Discord.
 		</p>
 		<h2>Sponsors</h2>
 		<p>
 			We thank all the wonderful backers over at Open Collective! Support Prism
-			Launcher and it's development by <a
-				href="https://opencollective.com/prismlauncher">becoming a backer</a
-			>.
+			Launcher and it's development by{" "}
+			<a href="https://opencollective.com/prismlauncher">becoming a backer</a>.
 		</p>
 		<a href="https://opencollective.com/prismlauncher#backers">
 			<img
@@ -225,17 +222,19 @@ import themesDark from "../assets/screenshots/landing/themes_dark.png";
 		</div>
 		<h2>Other Information</h2>
 		<p>
-			Prism Launcher is <a href="https://github.com/PrismLauncher/PrismLauncher"
-				>open-source</a
-			> and licensed under GPL-3.
+			Prism Launcher is{" "}
+			<a href="https://github.com/PrismLauncher/PrismLauncher">open-source</a>{" "}
+			and licensed under GPL-3.
 		</p>
 		<p>
 			Prism Launcher's logo and related assets are licensed under CC BY-SA 4.0.
 		</p>
 		<p>
-			This website is powered by <a href="https://astro.build">Astro</a>. The <a
-				href="https://github.com/PrismLauncher/prismlauncher.org">source code</a
-			> is licensed under AGPL-3.
+			This website is powered by <a href="https://astro.build">Astro</a>. The{" "}
+			<a href="https://github.com/PrismLauncher/prismlauncher.org">
+				source code
+			</a>{" "}
+			is licensed under AGPL-3.
 		</p>
 	</ProseCard>
 </MainLayout>

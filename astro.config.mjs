@@ -5,17 +5,13 @@ import icon from "astro-icon";
 import sitemap from "@astrojs/sitemap";
 import mdx from "@astrojs/mdx";
 import cloudflare from "@astrojs/cloudflare";
+import { cacheCloudflare } from "@astrojs/cloudflare/cache";
 
 import starlight from "@astrojs/starlight";
 
 export default defineConfig({
 	site: process.env.DEPLOY_URL || "https://prismlauncher.org",
 	output: "static",
-	adapter: cloudflare(),
-
-	vite: {
-		plugins: [tailwindcss()],
-	},
 
 	redirects: {
 		"/discord": "https://discord.gg/ArX2nafFz2",
@@ -25,6 +21,20 @@ export default defineConfig({
 		"/reddit": "https://www.reddit.com/r/PrismLauncher/",
 		"/twitter": "https://twitter.com/PrismLauncher",
 		"/bluesky": "https://bsky.app/profile/prismlauncher.org",
+	},
+
+	adapter: cloudflare({
+		imageService: "compile",
+		// Some MDX image transformations don't work on workerd/wasm
+		prerenderEnvironment: "node",
+	}),
+
+	cache: {
+		provider: cacheCloudflare(),
+	},
+
+	vite: {
+		plugins: [tailwindcss()],
 	},
 
 	integrations: [
@@ -54,29 +64,45 @@ export default defineConfig({
 			sidebar: [
 				{
 					label: "Overview",
-					autogenerate: {
-						directory: "wiki/overview",
-					},
+					items: [
+						{
+							autogenerate: {
+								directory: "wiki/overview",
+							},
+						},
+					],
 				},
 				{
 					label: "Getting Started",
-					autogenerate: {
-						directory: "wiki/getting-started",
-					},
+					items: [
+						{
+							autogenerate: {
+								directory: "wiki/getting-started",
+							},
+						},
+					],
 				},
 				{
 					label: "Help pages",
-					autogenerate: {
-						collapsed: true,
-						directory: "wiki/help-pages",
-					},
+					items: [
+						{
+							autogenerate: {
+								collapsed: true,
+								directory: "wiki/help-pages",
+							},
+						},
+					],
 				},
 				"wiki/branding",
 				{
 					label: "Development",
-					autogenerate: {
-						directory: "wiki/development",
-					},
+					items: [
+						{
+							autogenerate: {
+								directory: "wiki/development",
+							},
+						},
+					],
 				},
 			],
 

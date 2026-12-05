@@ -15,14 +15,16 @@ const { post } = Astro.props;
 	<PostMeta
 		class="mb-3"
 		date={post.data.date}
-		metadata={post.data.release_version
-			? [{ icon: "lucide:tag", text: `v${post.data.release_version}` }]
-			: []}
+		metadata={
+			post.data.release_version
+				? [{ icon: "lucide:tag", text: `v${post.data.release_version}` }]
+				: []
+		}
 	/>
 
 	<h3 class="heading-3 mb-3">
 		<a
-			href={`/news/${post.data.slug || post.slug}`}
+			href={`/news/${post.data.slug || post.id}`}
 			class="text-prism-link hover:underline"
 		>
 			{post.data.title}
@@ -31,11 +33,9 @@ const { post } = Astro.props;
 
 	<p class="mb-3">{post.data.description}</p>
 
-	{
-		post.data.tags.length > 0 && (
-			<footer>
-				<TagList tags={post.data.tags} />
-			</footer>
-		)
-	}
+	{post.data.tags.length > 0 && (
+		<footer>
+			<TagList tags={post.data.tags} />
+		</footer>
+	)}
 </Card>

@@ -19,7 +19,7 @@ export const GET: APIRoute = async ({ site = DEFAULT_URL }) => {
 		.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
 	const items = await Promise.all(
-		posts.map(async ({ data, slug, body }) => {
+		posts.map(async ({ data, id, body }) => {
 			const {
 				release_version,
 				minimum_macos_version,
@@ -27,7 +27,7 @@ export const GET: APIRoute = async ({ site = DEFAULT_URL }) => {
 				macos_signature,
 			} = data;
 
-			const link = new URL(`/news/${data.slug || slug}`, site).toString();
+			const link = new URL(`/news/${data.slug || id}`, site).toString();
 			const minMac = minimum_macos_version
 				? `\n    <sparkle:minimumSystemVersion>${minimum_macos_version}</sparkle:minimumSystemVersion>`
 				: "";

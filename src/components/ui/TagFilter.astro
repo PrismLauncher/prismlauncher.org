@@ -25,13 +25,11 @@ const popularTags = posts
 	.map(([tag]) => tag);
 ---
 
-{
-	popularTags.length > 0 && (
-		<TagList
-			tags={popularTags}
-			showAll
-			class={`gap-2 ${className}`}
-			activeTag={activeTag}
-		/>
-	)
-}
+{popularTags.length > 0 && (
+	<TagList
+		tags={popularTags}
+		showAll
+		class={`gap-2 ${className}`}
+		activeTag={activeTag}
+	/>
+)}

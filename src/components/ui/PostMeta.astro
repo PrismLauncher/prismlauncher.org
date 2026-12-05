@@ -18,27 +18,23 @@ const { date, readingTime, metadata = [], class: className = "" } = Astro.props;
 <div class={`flex flex-wrap items-center gap-4 text-sm ${className}`}>
 	<time datetime={date.toISOString()}>
 		<Icon name="lucide:calendar" size="14" class="inline mr-1" />
-		{
-			date.toLocaleDateString("en-US", {
-				year: "numeric",
-				month: "long",
-				day: "numeric",
-			})
-		}
+		{date.toLocaleDateString("en-US", {
+			year: "numeric",
+			month: "long",
+			day: "numeric",
+		})}
 	</time>
 
-	{
-		[
-			...(readingTime ? [{ icon: "lucide:clock", text: readingTime }] : []),
-			...metadata,
-		].map((item) => {
-			const Tag = item.href ? "a" : "span";
-			return (
-				<Tag href={item.href}>
-					<Icon name={item.icon} size="14" class="inline mr-1" />
-					{item.text}
-				</Tag>
-			);
-		})
-	}
+	{[
+		...(readingTime ? [{ icon: "lucide:clock", text: readingTime }] : []),
+		...metadata,
+	].map((item) => {
+		const Tag = item.href ? "a" : "span";
+		return (
+			<Tag href={item.href}>
+				<Icon name={item.icon} size="14" class="inline mr-1" />
+				{item.text}
+			</Tag>
+		);
+	})}
 </div>
