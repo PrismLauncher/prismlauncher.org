@@ -1,11 +1,12 @@
 import { defineCollection, z } from "astro:content";
+import { glob } from "astro/loaders";
 import { docsLoader } from "@astrojs/starlight/loaders";
 import { docsSchema } from "@astrojs/starlight/schema";
 
 export const collections = {
 	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
 	news: defineCollection({
-		type: "content",
+		loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/news" }),
 		schema: z.object({
 			title: z.string().min(1, "title is required"),
 			description: z.string().min(1, "description is required"),

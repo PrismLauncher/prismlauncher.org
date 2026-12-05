@@ -22,7 +22,7 @@ const { post } = Astro.props;
 
 	<h3 class="heading-3 mb-3">
 		<a
-			href={`/news/${post.data.slug || post.slug}`}
+			href={`/news/${post.data.slug || post.id}`}
 			class="text-prism-link hover:underline"
 		>
 			{post.data.title}
