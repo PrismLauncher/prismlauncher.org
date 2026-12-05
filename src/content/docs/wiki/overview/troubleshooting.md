@@ -101,7 +101,7 @@ If you are **comfortable** and **trust** Prism Launcher, then you can click on t
 
 ### <img src="https://upload.wikimedia.org/wikipedia/de/c/c2/Microsoft_Windows_7_logo.svg" alt="Windows 7 Logo" width=20px style="display: inline-block" /> Legacy Operating Systems
 
-Prism Launcher doesn't have support for old operating systems, such as Windows 7 and macOS 10.13 High Sierra.
+Prism Launcher doesn't have support for old operating systems, such as Windows 7 and macOS 12 Monterey.
 
 :::danger[The versions here aren't supported anymore!]
 These operating systems are very old and have reached the end of their life cycle. They are no longer supported by our launcher and these outdated launcher versions can break at any time. They are only listed here for historical reasons. **Do not ask for support on an unsupported OS version!**
@@ -113,6 +113,8 @@ The last version of Prism Launcher supporting Windows 7 and Windows 8.1 was Pris
 The last version of Prism Launcher supporting macOS 10.13 High Sierra, 10.14 Mojave, 10.15 Catalina is Prism Launcher's 9.4's Qt 5 build, downloadable [here](https://github.com/PrismLauncher/PrismLauncher/releases/download/9.4/PrismLauncher-macOS-Legacy-9.4.zip).
 
 The last version of Prism Launcher supporting macOS 11 Big Sur is Prism Launcher 9.4, downloadable [here](https://github.com/PrismLauncher/PrismLauncher/releases/download/9.4/PrismLauncher-macOS-9.4.zip).
+
+The last version of Prism Launcher supporting macOS 12 Monterey is Prism Launcher 11.1.1, downloadable [here](https://github.com/PrismLauncher/PrismLauncher/releases/download/11.1.1/PrismLauncher-macOS-11.1.1.zip).
 
 ### <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/TuxFlat.svg" alt="Linux Tux Logo" width=20px style="display: inline-block" /> Linux
 
