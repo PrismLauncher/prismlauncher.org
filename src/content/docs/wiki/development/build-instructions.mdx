@@ -11,7 +11,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 - A recent-ish operating system release
   - Windows 10 (1809 or later. Older versions may be supported, but aren't tested)
-  - macOS >= 12
+  - macOS >= 13
   - Ubuntu >= 22.04 (or equivalent)
 - A C++ compiler supporting at least C++17.
   - This includes GCC >= 8, Clang >= 5, and MSVC >= 19.15
@@ -193,7 +193,7 @@ cmake --preset windows_mingw
 ```bash
 cmake --preset macos \
   -D CMAKE_PREFIX_PATH="/opt/homebrew/opt/qt" \
-  -D CMAKE_OSX_DEPLOYMENT_TARGET=12
+  -D CMAKE_OSX_DEPLOYMENT_TARGET=13
 ```
 
 </TabItem>

@@ -140,7 +140,7 @@ export const DOWNLOADS = {
 
 	macos: [
 		{
-			title: "Monterey or later",
+			title: "Ventura or later",
 			downloads: [
 				{
 					title: "Universal (.zip)",
