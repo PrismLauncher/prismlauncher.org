@@ -36,5 +36,5 @@
 		"sharp": "0.35.6",
 		"wrangler": "4.171.0"
 	},
-	"packageManager": "pnpm@11.29.0"
+	"packageManager": "pnpm@12.28.0"
 }
