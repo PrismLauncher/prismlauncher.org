@@ -58,8 +58,8 @@ importers:
         specifier: 0.37.7
         version: 0.37.7(astro@5.18.1(@types/node@26.6.12)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.71.1)(supports-color@10.2.2)(typescript@5.9.3))(supports-color@10.2.2)
       '@iconify-json/lucide':
-        specifier: 1.2.168
-        version: 1.2.168
+        specifier: 1.2.169
+        version: 1.2.169
       '@iconify-json/simple-icons':
         specifier: 1.2.107
         version: 1.2.107
@@ -899,8 +899,8 @@ packages:
   '@fontsource-variable/inter@5.3.2':
     resolution: {integrity: sha512-uCZvVMkXSHx/ZIfx4ahVFFH1iyI+Lm2utPI5X12NXXfoAjWBm50tC6N9clm5vBrAl0Fm0sa5Vrnr1qYGcEs67A==}
 
-  '@iconify-json/lucide@1.2.168':
-    resolution: {integrity: sha512-wxyPaFU/mjTz+3AKZN+bgXshr1bV/t+sHOz4F84NeKDB8w6zkVQPTTefnHuT08DaJL/xWbZGbXPjZ6jc8etIfA==}
+  '@iconify-json/lucide@1.2.169':
+    resolution: {integrity: sha512-GnhLzCgHttslo1V6BpHHDVh12jlEoG0xkpSxrCjMU4k3iJBBeWrOudNNgc6xmfDZ3NDc8LSy2kOrsGmwNgI9TQ==}
 
   '@iconify-json/simple-icons@1.2.107':
     resolution: {integrity: sha512-rSewGYyWwItIp+wn9sUC6V4ILwwkOxYaVVrw3Tn/oL3R1OuQUEvgyY7Tu9B9sJCBwq2b2yogbyJ7xaxa7EFXFA==}
@@ -3995,7 +3995,7 @@ snapshots:
 
   '@fontsource-variable/inter@5.3.2': {}
 
-  '@iconify-json/lucide@1.2.168':
+  '@iconify-json/lucide@1.2.169':
     dependencies:
       '@iconify/types': 2.0.0
 
