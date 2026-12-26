@@ -34,7 +34,7 @@
 		"prettier": "3.10.3",
 		"prettier-plugin-astro": "0.14.1",
 		"sharp": "0.35.6",
-		"wrangler": "4.176.2"
+		"wrangler": "4.177.0"
 	},
 	"packageManager": "pnpm@11.29.1"
 }
